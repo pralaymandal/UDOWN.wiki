@@ -9,6 +9,9 @@ There is nothing special in installation though it is required to be installed i
 First clone or download the repository
 If you downloaded the repository then 
 simply extract it.
-Open the folder UDOWN them copy youtube-downloader , ytcode.py & uicomplete.py to ~/bin .
+```
+Open the folder UDOWN
+copy youtube-downloader , ytcode.py & uicomplete.py to ~/bin .
 Run chmod +x youtube-downloader
+```
 UuuHuu here we go , its done.
